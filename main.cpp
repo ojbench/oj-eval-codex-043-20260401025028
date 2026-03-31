@@ -1,4 +1,4 @@
-#include <bits/stdc++.h>
+#include <iostream>
 using namespace std;
 
 namespace LIST {
@@ -152,4 +152,3 @@ int main() {
     LIST::Clear();
     return 0;
 }
-
